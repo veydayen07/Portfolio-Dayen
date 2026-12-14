@@ -62,20 +62,17 @@ document.addEventListener("DOMContentLoaded", () => {
         { label: "GitHub Repo", url: "https://github.com/veydayen07/Clinic-Profile", primary: false },
       ],
     },
-    forecasting: {
-      category: "Machine Learning & Data Analytics",
-      title: "AI-Driven Sales Forecasting Dashboard",
+    wirawarga: {
+      category: "MSME E-Commerce Platform",
+      title: "WiraWarga — MSME E-Commerce",
       description:
-        "30-day retail sales forecasting platform powered by Random Forest regression trained on Kaggle historical datasets.",
+        "An e-commerce web application designed for local MSMEs (UMKM), enabling small businesses to showcase products, manage orders, and connect directly with customers.",
       highlights: [
-        "Architecture: Python ML API & Vue.js Frontend",
-        "Analytics: Historical trend vs. 30-day AI projection",
-        "Cloud Hosting: Railway (API) & Netlify (UI)",
+        "Frontend: Built with Vue.js for a fast, reactive shopping experience",
+        "Backend & Database: Powered by Supabase (Auth, PostgreSQL, Storage)",
+        "Key Features: Product catalog, cart flow, and merchant order management",
       ],
-      links: [
-        { label: "Live App", url: "https://sales-forecasting-ml.netlify.app", primary: true },
-        { label: "GitHub Repo", url: "https://github.com/veydayen07/sales-forecasting", primary: false },
-      ],
+      links: [],
     },
     humify: {
       category: "Enterprise System (Web & Mobile Demo)",
