@@ -12,6 +12,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -38,54 +39,18 @@ body {
   background: #2ecc71;
 }
 
-/* Reveal animation for scroll */
-.reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+/* Active navbar link indicator */
+.nav-link {
+  position: relative;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-@theme {
-  --color-bg-primary: #111111;
-  --color-bg-card: #1b1c26;
-  --color-bg-card-hover: #222431;
-  --color-accent: #2ecc71;
-  --color-accent-hover: #27ae60;
-  --color-border-subtle: #282a36;
-  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: #111111;
-  color: #f3f4f6;
-  font-family: var(--font-sans);
-}
-
-/* Custom subtle scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #111111;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #282a36;
-  border-radius: 9999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #2ecc71;
+.nav-link.active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
 }
 
 /* Reveal animation for scroll */

@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Backend: Laravel REST API deployed on Railway",
       ],
       links: [
-        { label: "Live Demo", url: "https://hris-humify-production.up.railway.app", primary: true },
+        { label: "Live Demo", url: "https://hris-humify-webapp-production.up.railway.app", primary: true },
         { label: "GitHub Repo", url: "https://github.com/veydayen07/Hris-Humify", primary: false },
       ],
     },
@@ -216,4 +216,72 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   revealElements.forEach((el) => observer.observe(el));
+
+  // 6. Active Navbar Link on Scroll (Scrollspy)
+  const navbar = document.getElementById("navbar");
+  const navLinks = document.querySelectorAll(".nav-link");
+  const sections = document.querySelectorAll("main section[id]");
+
+  function setActiveNavLink(sectionId) {
+    navLinks.forEach((link) => {
+      const isActive = link.getAttribute("href") === `#${sectionId}`;
+      link.classList.toggle("active", isActive);
+    });
+
+    mobileNavLinks.forEach((link) => {
+      const href = link.getAttribute("href");
+      if (href === "#contact") return;
+      const isActive = href === `#${sectionId}`;
+      link.classList.toggle("text-accent", isActive);
+      link.classList.toggle("text-gray-300", !isActive);
+    });
+  }
+
+  function updateActiveSection() {
+    if (!sections.length) return;
+
+    const navbarHeight = navbar ? navbar.offsetHeight : 80;
+    const scrollPos = window.scrollY + navbarHeight + 60;
+    const atBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 4;
+
+    let currentId = sections[0].id;
+
+    if (atBottom) {
+      currentId = sections[sections.length - 1].id;
+    } else {
+      sections.forEach((section) => {
+        if (section.offsetTop <= scrollPos) {
+          currentId = section.id;
+        }
+      });
+    }
+
+    setActiveNavLink(currentId);
+  }
+
+  let scrollTicking = false;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!scrollTicking) {
+        window.requestAnimationFrame(() => {
+          updateActiveSection();
+          scrollTicking = false;
+        });
+        scrollTicking = true;
+      }
+    },
+    { passive: true }
+  );
+
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const targetId = link.getAttribute("href")?.slice(1);
+      if (targetId) setActiveNavLink(targetId);
+    });
+  });
+
+  updateActiveSection();
 });

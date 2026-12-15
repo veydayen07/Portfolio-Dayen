@@ -43,7 +43,9 @@
         <nav
           class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300"
         >
-          <a href="#home" class="nav-link hover:text-accent transition-colors"
+          <a
+            href="#home"
+            class="nav-link active hover:text-accent transition-colors"
             >Home</a
           >
           <a
@@ -85,7 +87,7 @@
           type="button"
           aria-label="Toggle navigation menu"
           aria-expanded="false"
-          class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white hover:bg-bg-card transition-colors"
+          class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white hover:bg-bg-card transition-colors cursor-pointer"
         >
           <svg
             class="w-6 h-6"
@@ -243,7 +245,7 @@
                 <span
                   class="text-xs font-semibold uppercase tracking-wider bg-bg-primary/20 px-3 py-1 rounded-full"
                 >
-                  assets/images/profile.png
+                  assets/images/veydayen.jpeg
                 </span>
               </div>
             </div>
@@ -429,13 +431,7 @@
           </div>
 
           <!--
-            REMARK UNTUK USER:
-            Semua logo di bawah ini menggunakan folder ./assets/logos/
-            Silakan siapkan gambar logo (PNG/SVG) dengan nama file berikut:
-            - html.png / css.png / js.png / tailwind.png
-            - react.png / nextjs.png / vuejs.png / laravel.png
-            - php.png / sql.png / git.png / mikrotik.png
-            (Sementara gambar belum dimasukkan, fallback badge otomatis tampil agar layout tetap rapi.)
+            Tech Stack Logos stored locally in ./assets/logos/ (SVG format)
           -->
           <div
             class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"
@@ -444,9 +440,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo HTML5 di ./assets/logos/html.png -->
               <img
-                src="./assets/logos/html.png"
+                src="./assets/logos/html.svg"
                 alt="HTML5 Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -465,9 +460,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo CSS3 di ./assets/logos/css.png -->
               <img
-                src="./assets/logos/css.png"
+                src="./assets/logos/css.svg"
                 alt="CSS3 Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -486,9 +480,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo JavaScript di ./assets/logos/js.png -->
               <img
-                src="./assets/logos/js.png"
+                src="./assets/logos/js.svg"
                 alt="JavaScript Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -507,9 +500,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo Tailwind CSS di ./assets/logos/tailwind.png -->
               <img
-                src="./assets/logos/tailwind.png"
+                src="./assets/logos/tailwind.svg"
                 alt="Tailwind CSS Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -530,9 +522,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo React JS di ./assets/logos/react.png -->
               <img
-                src="./assets/logos/react.png"
+                src="./assets/logos/react.svg"
                 alt="React JS Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -551,9 +542,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo Next.js di ./assets/logos/nextjs.png -->
               <img
-                src="./assets/logos/nextjs.png"
+                src="./assets/logos/nextjs.svg"
                 alt="Next.js Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -572,9 +562,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo Vue.js di ./assets/logos/vuejs.png -->
               <img
-                src="./assets/logos/vuejs.png"
+                src="./assets/logos/vuejs.svg"
                 alt="Vue.js Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -593,9 +582,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo Laravel di ./assets/logos/laravel.png -->
               <img
-                src="./assets/logos/laravel.png"
+                src="./assets/logos/laravel.svg"
                 alt="Laravel Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -614,9 +602,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo PHP di ./assets/logos/php.png -->
               <img
-                src="./assets/logos/php.png"
+                src="./assets/logos/php.svg"
                 alt="PHP Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -635,9 +622,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo SQL/Database di ./assets/logos/sql.png -->
               <img
-                src="./assets/logos/sql.png"
+                src="./assets/logos/sql.svg"
                 alt="SQL Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -656,9 +642,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo Git di ./assets/logos/git.png -->
               <img
-                src="./assets/logos/git.png"
+                src="./assets/logos/git.svg"
                 alt="Git Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -677,9 +662,8 @@
             <div
               class="tech-card bg-bg-card border border-white/5 hover:border-accent/50 rounded-2xl p-5 flex flex-col items-center justify-center gap-3 transition-all hover:-translate-y-1"
             >
-              <!-- REMARK: Masukkan logo MikroTik di ./assets/logos/mikrotik.png -->
               <img
-                src="./assets/logos/mikrotik.png"
+                src="./assets/logos/mikrotik.svg"
                 alt="MikroTik Logo"
                 class="w-10 h-10 object-contain"
                 onerror="
@@ -720,21 +704,21 @@
             <button
               type="button"
               data-filter="all"
-              class="filter-btn active px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-accent text-white transition-all"
+              class="filter-btn active px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-accent text-white transition-all cursor-pointer"
             >
               All Projects
             </button>
             <button
               type="button"
               data-filter="software"
-              class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bg-card text-gray-300 hover:text-white border border-white/10 transition-all"
+              class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bg-card text-gray-300 hover:text-white border border-white/10 transition-all cursor-pointer"
             >
               Software Engineering
             </button>
             <button
               type="button"
               data-filter="infrastructure"
-              class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bg-card text-gray-300 hover:text-white border border-white/10 transition-all"
+              class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-bg-card text-gray-300 hover:text-white border border-white/10 transition-all cursor-pointer"
             >
               IT Support &amp; Infrastructure
             </button>
@@ -789,7 +773,7 @@
               <button
                 type="button"
                 data-project="mirevelle"
-                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left"
+                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left cursor-pointer"
               >
                 See Project <span class="text-accent text-sm">&rarr;</span>
               </button>
@@ -840,7 +824,7 @@
               <button
                 type="button"
                 data-project="wirawarga"
-                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left"
+                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left cursor-pointer"
               >
                 See Project <span class="text-accent text-sm">&rarr;</span>
               </button>
@@ -891,7 +875,7 @@
               <button
                 type="button"
                 data-project="humify"
-                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left"
+                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left cursor-pointer"
               >
                 See Project <span class="text-accent text-sm">&rarr;</span>
               </button>
@@ -906,9 +890,8 @@
                 <div
                   class="relative aspect-video rounded-xl overflow-hidden bg-bg-primary mb-5 border border-white/5"
                 >
-                  <!-- REMARK: Masukkan foto dokumentasi Network Rack & Router di ./assets/projects/network-onu.jpg -->
                   <img
-                    src="./assets/projects/network-onu.jpg"
+                    src="./assets/images/network-onu.jpg"
                     alt="Wi-Fi Router Deployment and Optical ONU Maintenance"
                     class="w-full h-full object-cover"
                     onerror="
@@ -923,7 +906,7 @@
                       class="text-xs font-semibold text-accent uppercase tracking-wider mb-1"
                       >Network &amp; Fiber Optic</span
                     >
-                    <span class="text-xs">assets/projects/network-onu.jpg</span>
+                    <span class="text-xs">assets/images/network-onu.jpg</span>
                   </div>
                 </div>
                 <span
@@ -942,7 +925,7 @@
               <button
                 type="button"
                 data-project="network"
-                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left"
+                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left cursor-pointer"
               >
                 See Project <span class="text-accent text-sm">&rarr;</span>
               </button>
@@ -957,9 +940,8 @@
                 <div
                   class="relative aspect-video rounded-xl overflow-hidden bg-bg-primary mb-5 border border-white/5"
                 >
-                  <!-- REMARK: Masukkan foto dokumentasi Control Room & CCTV di ./assets/projects/control-room.jpg -->
                   <img
-                    src="./assets/projects/control-room.jpg"
+                    src="./assets/images/control-room.jpg"
                     alt="Control Room Operations and Field CCTV Installation"
                     class="w-full h-full object-cover"
                     onerror="
@@ -975,7 +957,7 @@
                       >BAS &bull; CCTV &bull; MCFA</span
                     >
                     <span class="text-xs"
-                      >assets/projects/control-room.jpg</span
+                      >assets/images/control-room.jpg</span
                     >
                   </div>
                 </div>
@@ -995,7 +977,7 @@
               <button
                 type="button"
                 data-project="controlroom"
-                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left"
+                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left cursor-pointer"
               >
                 See Project <span class="text-accent text-sm">&rarr;</span>
               </button>
@@ -1010,9 +992,8 @@
                 <div
                   class="relative aspect-video rounded-xl overflow-hidden bg-bg-primary mb-5 border border-white/5"
                 >
-                  <!-- REMARK: Masukkan foto dokumentasi Hardware & IP PABX di ./assets/projects/hardware-pabx.jpg -->
                   <img
-                    src="./assets/projects/hardware-pabx.jpg"
+                    src="./assets/images/hardware-pabx.jpg"
                     alt="Workstation Storage Upgrade and IP PABX Provisioning"
                     class="w-full h-full object-cover"
                     onerror="
@@ -1028,7 +1009,7 @@
                       >Hardware &amp; Grandstream VoIP</span
                     >
                     <span class="text-xs"
-                      >assets/projects/hardware-pabx.jpg</span
+                      >assets/images/hardware-pabx.jpg</span
                     >
                   </div>
                 </div>
@@ -1048,7 +1029,7 @@
               <button
                 type="button"
                 data-project="pabx"
-                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left"
+                class="open-modal-btn mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white hover:text-accent transition-colors text-left cursor-pointer"
               >
                 See Project <span class="text-accent text-sm">&rarr;</span>
               </button>
@@ -1532,7 +1513,7 @@
           id="close-modal-btn"
           type="button"
           aria-label="Close modal"
-          class="absolute top-5 right-5 text-gray-400 hover:text-white transition-colors"
+          class="absolute top-5 right-5 text-gray-400 hover:text-white transition-colors cursor-pointer"
         >
           <svg
             class="w-6 h-6"
