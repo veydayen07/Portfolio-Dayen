@@ -72,7 +72,10 @@ document.addEventListener("DOMContentLoaded", () => {
         "Backend & Database: Powered by Supabase (Auth, PostgreSQL, Storage)",
         "Key Features: Product catalog, cart flow, and merchant order management",
       ],
-      links: [],
+      links: [
+        { label: "Live Demo", url: "https://wirawarga.netlify.app/", primary: true },
+        { label: "Admin Login", url: "https://wirawarga.netlify.app/admin/login", primary: false },
+      ],
     },
     humify: {
       category: "Enterprise System (Web & Mobile Demo)",
@@ -87,6 +90,20 @@ document.addEventListener("DOMContentLoaded", () => {
       links: [
         { label: "Live Demo", url: "https://hris-humify-webapp-production.up.railway.app", primary: true },
         { label: "GitHub Repo", url: "https://github.com/veydayen07/Hris-Humify", primary: false },
+      ],
+    },
+    humifymobile: {
+      category: "Mobile Application (Humify Companion)",
+      title: "Humify Mobile — Attendance & HRIS App",
+      description:
+        "Mobile companion application for the Humify HRIS ecosystem, enabling employees to perform face-verified and geolocation-bounded attendance check-ins and manage leave requests.",
+      highlights: [
+        "Face Reference & Camera Check-in: Biometric face registration and selfie attendance",
+        "Geolocation Validation: Office radius verification (100m boundary check)",
+        "Self-Service HRIS: Attendance history, leave/permission submission, and office location view",
+      ],
+      links: [
+        { label: "GitHub Repo", url: "https://github.com/veydayen07/humify-mobile", primary: true },
       ],
     },
     network: {
